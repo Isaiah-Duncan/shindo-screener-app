@@ -1,8 +1,44 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-11-29T20:45:05Z",
- "count": 532,
+ "updated_at": "2026-11-30T11:35:11Z",
+ "count": 535,
  "events": [
+  {
+   "id": "20261130191054",
+   "time": "2026-11-30T19:10:00+09:00",
+   "location_ja": "茨城県北部",
+   "lat": 36.8,
+   "lon": 140.6,
+   "depth_km": 10.0,
+   "magnitude": 3.9,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261130135318",
+   "time": "2026-11-30T13:53:00+09:00",
+   "location_ja": "奄美大島近海",
+   "lat": 28.1,
+   "lon": 129.0,
+   "depth_km": 40.0,
+   "magnitude": 3.8,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261130121430",
+   "time": "2026-11-30T12:08:00+09:00",
+   "location_ja": "アリューシャン列島",
+   "lat": 51.6,
+   "lon": 177.0,
+   "depth_km": 0.0,
+   "magnitude": 7.5,
+   "max_shindo": null,
+   "report_type": "遠地地震に関する情報",
+   "info_ja": "この地震により、日本の沿岸では若干の海面変動があるかもしれませんが、被害の心配はありません。\n震源の近傍で津波発生の可能性があります。"
+  },
   {
    "id": "20261130032807",
    "time": "2026-11-30T03:28:00+09:00",
