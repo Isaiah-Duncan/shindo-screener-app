@@ -1,8 +1,20 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-04T17:43:15Z",
- "count": 550,
+ "updated_at": "2026-12-05T16:36:11Z",
+ "count": 551,
  "events": [
+  {
+   "id": "20261205221159",
+   "time": "2026-12-05T22:11:00+09:00",
+   "location_ja": "青森県東方沖",
+   "lat": 40.9,
+   "lon": 142.1,
+   "depth_km": 60.0,
+   "magnitude": 3.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261205012544",
    "time": "2026-12-05T01:25:00+09:00",
