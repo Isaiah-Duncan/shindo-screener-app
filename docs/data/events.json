@@ -1,8 +1,56 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-06T12:36:43Z",
- "count": 558,
+ "updated_at": "2026-12-06T20:55:18Z",
+ "count": 562,
  "events": [
+  {
+   "id": "20261207043432",
+   "time": "2026-12-07T04:34:00+09:00",
+   "location_ja": "熊本県熊本地方",
+   "lat": 32.5,
+   "lon": 130.6,
+   "depth_km": 0.0,
+   "magnitude": 2.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261207034805",
+   "time": "2026-12-07T03:48:00+09:00",
+   "location_ja": "熊本県天草・芦北地方",
+   "lat": 32.3,
+   "lon": 130.5,
+   "depth_km": 10.0,
+   "magnitude": 2.8,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261207013752",
+   "time": "2026-12-07T01:37:00+09:00",
+   "location_ja": "長野県南部",
+   "lat": 35.8,
+   "lon": 137.5,
+   "depth_km": 10.0,
+   "magnitude": 3.2,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261206230334",
+   "time": "2026-12-06T23:03:00+09:00",
+   "location_ja": "長野県南部",
+   "lat": 35.8,
+   "lon": 137.5,
+   "depth_km": 10.0,
+   "magnitude": 2.5,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261206180823",
    "time": "2026-12-06T18:08:00+09:00",
