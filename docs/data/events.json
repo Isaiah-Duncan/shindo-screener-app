@@ -1,8 +1,20 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-06T20:55:18Z",
- "count": 562,
+ "updated_at": "2026-12-07T11:28:52Z",
+ "count": 563,
  "events": [
+  {
+   "id": "20261207145721",
+   "time": "2026-12-07T14:57:00+09:00",
+   "location_ja": "根室地方中部",
+   "lat": 43.4,
+   "lon": 145.2,
+   "depth_km": 90.0,
+   "magnitude": 4.1,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261207043432",
    "time": "2026-12-07T04:34:00+09:00",
