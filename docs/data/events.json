@@ -1,8 +1,56 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-08T22:30:05Z",
- "count": 569,
+ "updated_at": "2026-12-09T22:22:27Z",
+ "count": 573,
  "events": [
+  {
+   "id": "20261210001256",
+   "time": "2026-12-10T00:12:00+09:00",
+   "location_ja": "石川県能登地方",
+   "lat": 37.3,
+   "lon": 136.9,
+   "depth_km": 10.0,
+   "magnitude": 2.6,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261209231241",
+   "time": "2026-12-09T23:12:00+09:00",
+   "location_ja": "宮古島近海",
+   "lat": 24.6,
+   "lon": 125.1,
+   "depth_km": 40.0,
+   "magnitude": 3.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261209203455",
+   "time": "2026-12-09T20:34:00+09:00",
+   "location_ja": "石川県能登地方",
+   "lat": 37.2,
+   "lon": 136.9,
+   "depth_km": 10.0,
+   "magnitude": 3.1,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261209181054",
+   "time": "2026-12-09T18:10:00+09:00",
+   "location_ja": "熊本県天草・芦北地方",
+   "lat": 32.4,
+   "lon": 130.5,
+   "depth_km": 10.0,
+   "magnitude": 2.6,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261209054200",
    "time": "2026-12-09T05:41:00+09:00",
