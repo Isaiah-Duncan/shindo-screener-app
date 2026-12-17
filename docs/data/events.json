@@ -1,8 +1,56 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-17T01:05:38Z",
- "count": 615,
+ "updated_at": "2026-12-17T07:12:44Z",
+ "count": 619,
  "events": [
+  {
+   "id": "20261217144603",
+   "time": "2026-12-17T14:45:00+09:00",
+   "location_ja": "茨城県北部",
+   "lat": 36.5,
+   "lon": 140.6,
+   "depth_km": 60.0,
+   "magnitude": 3.6,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261217143518",
+   "time": "2026-12-17T14:35:00+09:00",
+   "location_ja": "日高地方中部",
+   "lat": 42.5,
+   "lon": 142.5,
+   "depth_km": 0.0,
+   "magnitude": 3.0,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261217141228",
+   "time": "2026-12-17T14:08:00+09:00",
+   "location_ja": "静岡県西部",
+   "lat": 34.7,
+   "lon": 138.0,
+   "depth_km": 10.0,
+   "magnitude": 2.5,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261217113152",
+   "time": "2026-12-17T11:31:00+09:00",
+   "location_ja": "熊本県熊本地方",
+   "lat": 32.5,
+   "lon": 130.6,
+   "depth_km": 10.0,
+   "magnitude": 3.2,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261217063629",
    "time": "2026-12-17T06:36:00+09:00",
