@@ -1,8 +1,44 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-19T01:41:48Z",
- "count": 634,
+ "updated_at": "2026-12-19T06:57:52Z",
+ "count": 637,
  "events": [
+  {
+   "id": "20261219124355",
+   "time": "2026-12-19T12:43:00+09:00",
+   "location_ja": "福井県嶺北",
+   "lat": 35.9,
+   "lon": 136.6,
+   "depth_km": 10.0,
+   "magnitude": 2.7,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261219121242",
+   "time": "2026-12-19T12:12:00+09:00",
+   "location_ja": "駿河湾",
+   "lat": 34.7,
+   "lon": 138.3,
+   "depth_km": 30.0,
+   "magnitude": 3.7,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261219111619",
+   "time": "2026-12-19T11:16:00+09:00",
+   "location_ja": "福井県嶺北",
+   "lat": 35.9,
+   "lon": 136.6,
+   "depth_km": 10.0,
+   "magnitude": 4.0,
+   "max_shindo": "3",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261219082735",
    "time": "2026-12-19T08:27:00+09:00",
