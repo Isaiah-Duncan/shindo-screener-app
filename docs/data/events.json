@@ -1,8 +1,32 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-21T05:35:16Z",
- "count": 646,
+ "updated_at": "2026-12-21T13:30:59Z",
+ "count": 648,
  "events": [
+  {
+   "id": "20261221221601",
+   "time": "2026-12-21T22:15:00+09:00",
+   "location_ja": "宮城県沖",
+   "lat": 38.9,
+   "lon": 141.9,
+   "depth_km": 50.0,
+   "magnitude": 3.6,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261221155403",
+   "time": "2026-12-21T15:54:00+09:00",
+   "location_ja": "千葉県東方沖",
+   "lat": 35.8,
+   "lon": 140.9,
+   "depth_km": 20.0,
+   "magnitude": 4.3,
+   "max_shindo": "3",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261221124614",
    "time": "2026-12-21T12:46:00+09:00",
