@@ -1,8 +1,56 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-22T17:19:25Z",
- "count": 652,
+ "updated_at": "2026-12-23T16:14:09Z",
+ "count": 656,
  "events": [
+  {
+   "id": "20261224001104",
+   "time": "2026-12-24T00:10:00+09:00",
+   "location_ja": "茨城県沖",
+   "lat": 36.6,
+   "lon": 140.9,
+   "depth_km": 50.0,
+   "magnitude": 3.0,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261223220239",
+   "time": "2026-12-23T22:03:00+09:00",
+   "location_ja": "トカラ列島近海",
+   "lat": 29.4,
+   "lon": 129.5,
+   "depth_km": 10.0,
+   "magnitude": 2.0,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261223220108",
+   "time": "2026-12-23T22:01:00+09:00",
+   "location_ja": "トカラ列島近海",
+   "lat": 29.4,
+   "lon": 129.5,
+   "depth_km": 20.0,
+   "magnitude": 2.2,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261223212657",
+   "time": "2026-12-23T21:26:00+09:00",
+   "location_ja": "福島県会津",
+   "lat": 37.0,
+   "lon": 139.4,
+   "depth_km": 0.0,
+   "magnitude": 1.8,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261222210148",
    "time": "2026-12-22T21:01:00+09:00",
