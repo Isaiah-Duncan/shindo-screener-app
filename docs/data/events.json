@@ -1,8 +1,20 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-28T10:38:09Z",
- "count": 684,
+ "updated_at": "2026-12-28T21:08:49Z",
+ "count": 685,
  "events": [
+  {
+   "id": "20261229060325",
+   "time": "2026-12-29T06:03:00+09:00",
+   "location_ja": "長野県南部",
+   "lat": 35.9,
+   "lon": 137.6,
+   "depth_km": 10.0,
+   "magnitude": 2.9,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261228173635",
    "time": "2026-12-28T17:36:00+09:00",
