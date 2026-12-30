@@ -1,8 +1,68 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-29T19:07:12Z",
- "count": 689,
+ "updated_at": "2026-12-30T07:15:53Z",
+ "count": 694,
  "events": [
+  {
+   "id": "20261230153818",
+   "time": "2026-12-30T15:38:00+09:00",
+   "location_ja": "根室半島南東沖",
+   "lat": 43.4,
+   "lon": 146.1,
+   "depth_km": 50.0,
+   "magnitude": 4.1,
+   "max_shindo": "3",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261230152155",
+   "time": "2026-12-30T15:21:00+09:00",
+   "location_ja": "静岡県西部",
+   "lat": 34.9,
+   "lon": 137.9,
+   "depth_km": 20.0,
+   "magnitude": 2.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261230144402",
+   "time": "2026-12-30T14:43:00+09:00",
+   "location_ja": "茨城県北部",
+   "lat": 36.5,
+   "lon": 140.6,
+   "depth_km": 90.0,
+   "magnitude": 3.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261230125502",
+   "time": "2026-12-30T12:54:00+09:00",
+   "location_ja": "青森県津軽南部",
+   "lat": 40.6,
+   "lon": 140.8,
+   "depth_km": 10.0,
+   "magnitude": 2.9,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20261230111411",
+   "time": "2026-12-30T11:14:00+09:00",
+   "location_ja": "青森県津軽北部",
+   "lat": 40.7,
+   "lon": 140.8,
+   "depth_km": 10.0,
+   "magnitude": 4.9,
+   "max_shindo": "4",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261230005225",
    "time": "2026-12-30T00:52:00+09:00",
