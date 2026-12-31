@@ -1,8 +1,20 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2026-12-31T01:55:43Z",
- "count": 696,
+ "updated_at": "2026-12-31T16:53:40Z",
+ "count": 697,
  "events": [
+  {
+   "id": "20261231221019",
+   "time": "2026-12-31T22:10:00+09:00",
+   "location_ja": "熊本県天草・芦北地方",
+   "lat": 32.4,
+   "lon": 130.5,
+   "depth_km": 0.0,
+   "magnitude": 2.6,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20261231085948",
    "time": "2026-12-31T08:59:00+09:00",
