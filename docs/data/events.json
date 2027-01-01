@@ -1,8 +1,68 @@
 {
  "source": "JMA earthquake information, via Wolfx (https://api.wolfx.jp/jma_eqlist.json)",
- "updated_at": "2027-01-01T02:59:03Z",
- "count": 701,
+ "updated_at": "2027-01-01T10:45:40Z",
+ "count": 706,
  "events": [
+  {
+   "id": "20270101152039",
+   "time": "2027-01-01T15:13:00+09:00",
+   "location_ja": "茨城県北部",
+   "lat": 36.7,
+   "lon": 140.6,
+   "depth_km": 10.0,
+   "magnitude": 2.2,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20270101140354",
+   "time": "2027-01-01T14:03:00+09:00",
+   "location_ja": "橘湾",
+   "lat": 32.7,
+   "lon": 130.1,
+   "depth_km": 10.0,
+   "magnitude": 2.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20270101140013",
+   "time": "2027-01-01T14:00:00+09:00",
+   "location_ja": "宮城県沖",
+   "lat": 38.9,
+   "lon": 141.7,
+   "depth_km": 70.0,
+   "magnitude": 3.7,
+   "max_shindo": "2",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20270101131547",
+   "time": "2027-01-01T13:15:00+09:00",
+   "location_ja": "熊本県天草・芦北地方",
+   "lat": 32.3,
+   "lon": 130.5,
+   "depth_km": 0.0,
+   "magnitude": 2.4,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
+  {
+   "id": "20270101120654",
+   "time": "2027-01-01T12:06:00+09:00",
+   "location_ja": "熊本県天草・芦北地方",
+   "lat": 32.3,
+   "lon": 130.5,
+   "depth_km": 0.0,
+   "magnitude": 2.2,
+   "max_shindo": "1",
+   "report_type": "震源・震度情報",
+   "info_ja": "この地震による津波の心配はありません。"
+  },
   {
    "id": "20270101075224",
    "time": "2027-01-01T07:52:00+09:00",
